@@ -1,26 +1,23 @@
-RNS feed del 02/12/2026, letto alle 15:05 (Londra).
+RNS feed del 02/12/2026, letto alle 15:10 (Londra).
 
 STATO FONTI
-Investegate (RNS e altri, UK): OK (40551 caratteri)
-London Stock Exchange News Explorer: OK (3551 caratteri)
+Investegate (RNS e altri, UK): OK (40715 caratteri)
+London Stock Exchange News Explorer: OK (3627 caratteri)
 Euronext company news: OK (7891 caratteri)
-Nasdaq Nordic corporate news: PROBLEMA (97 caratteri)
-EQS News: OK (12731 caratteri)
-MFN (nordici): OK (5573 caratteri)
+Nasdaq Nordic company news: PROBLEMA (267 caratteri)
+Cision (nordici ed Europa): PROBLEMA (250 caratteri)
+EQS News: PROBLEMA (248 caratteri)
+MFN (nordici): PROBLEMA (234 caratteri)
 
 RIGHE SEGNALATE (parole chiave)
-[Investegate (RNS e altri, UK)] Publication of Prospectus
-[Investegate (RNS e altri, UK)] Sanctuary Group 2027 Half Year Trading Update
-[Investegate (RNS e altri, UK)] Year End Trading Update
-[Investegate (RNS e altri, UK)] Notice of the 50th Annual General Meeting
-[Investegate (RNS e altri, UK)] Trading Update and FY27 Outlook
-[Investegate (RNS e altri, UK)] Trading Statement
-[Investegate (RNS e altri, UK)] Shareholder Notification 2027 Subscription Rights
-[Investegate (RNS e altri, UK)] Issue of Equity and TVR
-[Investegate (RNS e altri, UK)] Notice of the 49th Annual General Meeting
-[Euronext company news] 14:00 CET Olav Thon Eiendom AS SHARE CAPITAL INCREASE IN OLAV THON EIENDOM AS 35101010 Real Estate Holding and Development Total number of voting rights and capital
-[EQS News] Annual general meeting 2026 (virtual event)
-[MFN (nordici)] IBT publishes information document regarding rights issue
-[MFN (nordici)] IBT offentliggör informationsdokument avseende företrädesemission
-[MFN (nordici)] Bulletin from the Annual General Meeting of AcadeMedia AB (publ)
+[Investegate (RNS e altri, UK)] RNS | Jet2 (JET2) | Publication of Prospectus
+[Investegate (RNS e altri, UK)] RNS | SANCTUARY CAPITAL PLC (71WG) | Sanctuary Group 2027 Half Year Trading Update
+[Investegate (RNS e altri, UK)] RNS | CloudCoco Group (CLCO) | Year End Trading Update
+[Investegate (RNS e altri, UK)] RNS | BEXIMCO PHARMACEUTICALS LIMITED (BXP) | Notice of the 50th Annual General Meeting
+[Investegate (RNS e altri, UK)] RNS | Johnson Service Group (JSG) | Trading Update and FY27 Outlook
+[Investegate (RNS e altri, UK)] RNS | Berkeley Group Holdings (The) (BKG) | Trading Statement
+[Investegate (RNS e altri, UK)] RNS | Golden Prospect Precious Metals Ltd. (GPM) | Shareholder Notification 2027 Subscription Rights
+[Investegate (RNS e altri, UK)] RNS | Rockwood Strategic (RKW) | Issue of Equity and TVR
+[Investegate (RNS e altri, UK)] RNS | BEXIMCO PHARMACEUTICALS LIMITED (BXP) | Notice of the 49th Annual General Meeting
+[Euronext company news] 14:00 CET Olav Thon Eiendom AS KAPITALFORHØYELSE I OLAV THON EIENDOM AS 35101010 Real Estate Holding and Development Kapital- og stemmerettsendringer | 02 Dec 2026 | 14:00 CET Olav Thon Eiendom AS SHARE CAPITAL INCREASE IN OLAV THON EIENDOM AS 35101010 Real Estate Holding and Development Total number of voting rights and capital
 
