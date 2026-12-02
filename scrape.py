@@ -23,8 +23,10 @@ SOURCES = [
      "url": "https://www.londonstockexchange.com/news?tab=news-explorer", "pages": 1},
     {"name": "Euronext company news",
      "url": "https://live.euronext.com/en/products/equities/company-news", "pages": 1},
-    {"name": "Nasdaq Nordic corporate news",
-     "url": "https://view.news.eu.nasdaq.com/view?category=Corporate", "pages": 1},
+    {"name": "Nasdaq Nordic company news",
+     "url": "https://www.nasdaqomxnordic.com/news/companynews", "pages": 1},
+    {"name": "Cision (nordici ed Europa)",
+     "url": "https://news.cision.com/", "pages": 1},
     {"name": "EQS News",
      "url": "https://www.eqs-news.com/", "pages": 1},
     {"name": "MFN (nordici)",
@@ -43,6 +45,7 @@ KEYWORDS = re.compile(
 
 COOKIE_BUTTONS = [
     "Reject all", "Reject All", "Decline", "Only necessary", "Necessary only",
+    "Necessary cookies only", "Use necessary cookies only", "Deny",
     "Refuse all", "Tout refuser", "Alle ablehnen", "Rifiuta tutto",
     "Accept all", "Accept All", "I accept", "OK",
 ]
@@ -111,9 +114,12 @@ def main():
             body = "\n\n".join(texts)
             ok = "ERRORE" not in body and len(body) > 1500
             status.append(f"{src['name']}: {'OK' if ok else 'PROBLEMA'} ({len(body)} caratteri)")
-            for line in body.splitlines():
+            lines = body.splitlines()
+            for i, line in enumerate(lines):
                 if KEYWORDS.search(line) and len(line) < 300:
-                    flagged.append(f"[{src['name']}] {line}")
+                    # aggiunge le due righe precedenti (di solito ora e società)
+                    ctx_lines = " | ".join(lines[max(0, i - 2):i + 1])
+                    flagged.append(f"[{src['name']}] {ctx_lines}")
             sections.append(f"===== {src['name']} =====\n{body}")
         browser.close()
 
