@@ -1,0 +1,37 @@
+name: RNS feed
+
+on:
+  schedule:
+    # Due orari UTC per coprire ora solare e legale: lo script gira solo quando a Londra sono le 07.
+    - cron: "40 6 * * 1-5"
+    - cron: "40 7 * * 1-5"
+  workflow_dispatch: {}   # pulsante "Run workflow" per le prove manuali
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installa Playwright
+        run: |
+          pip install playwright==1.48.0
+          python -m playwright install --with-deps chromium
+      - name: Leggi le pagine
+        # Le prove manuali partono a qualsiasi ora (--force).
+        run: python scrape.py ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+      - name: Salva nel repository
+        run: |
+          if [ -d feed ]; then
+            git config user.name "rns-feed-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add feed
+            git commit -m "RNS feed $(date -u +%Y-%m-%d)" || echo "niente da salvare"
+            git push
+          fi
