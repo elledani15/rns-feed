@@ -1,13 +1,12 @@
-RNS feed del 02/12/2026, letto alle 15:10 (Londra).
+RNS feed del 02/12/2026, letto alle 15:20 (Londra).
 
 STATO FONTI
-Investegate (RNS e altri, UK): OK (40715 caratteri)
-London Stock Exchange News Explorer: OK (3627 caratteri)
+Investegate (RNS e altri, UK): OK (41429 caratteri)
+London Stock Exchange News Explorer: OK (3534 caratteri)
 Euronext company news: OK (7891 caratteri)
-Nasdaq Nordic company news: PROBLEMA (267 caratteri)
-Cision (nordici ed Europa): PROBLEMA (250 caratteri)
-EQS News: PROBLEMA (248 caratteri)
-MFN (nordici): PROBLEMA (234 caratteri)
+Cision (nordici ed Europa): OK (15456 caratteri)
+EQS News: OK (12754 caratteri)
+MFN (nordici): OK (5530 caratteri)
 
 RIGHE SEGNALATE (parole chiave)
 [Investegate (RNS e altri, UK)] RNS | Jet2 (JET2) | Publication of Prospectus
@@ -20,4 +19,9 @@ RIGHE SEGNALATE (parole chiave)
 [Investegate (RNS e altri, UK)] RNS | Rockwood Strategic (RKW) | Issue of Equity and TVR
 [Investegate (RNS e altri, UK)] RNS | BEXIMCO PHARMACEUTICALS LIMITED (BXP) | Notice of the 49th Annual General Meeting
 [Euronext company news] 14:00 CET Olav Thon Eiendom AS KAPITALFORHØYELSE I OLAV THON EIENDOM AS 35101010 Real Estate Holding and Development Kapital- og stemmerettsendringer | 02 Dec 2026 | 14:00 CET Olav Thon Eiendom AS SHARE CAPITAL INCREASE IN OLAV THON EIENDOM AS 35101010 Real Estate Holding and Development Total number of voting rights and capital
+[Cision (nordici ed Europa)] Huhtamaki reaches CDP Leadership level in Climate Change with an A- score | WED, DEC 02, 2026 14:25 CET | Huhtamaki received an A- score for Climate Change in CDP’s 2026 assessment, placing the company at CDP’s Leadership level. Huhtamaki also maintained B scores for Forests and Water Security.
+[EQS News] Dec 26 | Verbio SE | Annual general meeting 2026 (virtual event)
+[MFN (nordici)] 15:36:00 | Infant Bacterial Therapeutics | IBT publishes information document regarding rights issue
+[MFN (nordici)] 15:36:00 | Infant Bacterial Therapeutics | IBT offentliggör informationsdokument avseende företrädesemission
+[MFN (nordici)] 15:00:00 | AcadeMedia | Bulletin from the Annual General Meeting of AcadeMedia AB (publ)
 

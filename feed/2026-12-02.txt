@@ -1,13 +1,12 @@
-RNS feed del 02/12/2026, letto alle 15:10 (Londra).
+RNS feed del 02/12/2026, letto alle 15:20 (Londra).
 
 STATO FONTI
-Investegate (RNS e altri, UK): OK (40715 caratteri)
-London Stock Exchange News Explorer: OK (3627 caratteri)
+Investegate (RNS e altri, UK): OK (41429 caratteri)
+London Stock Exchange News Explorer: OK (3534 caratteri)
 Euronext company news: OK (7891 caratteri)
-Nasdaq Nordic company news: PROBLEMA (267 caratteri)
-Cision (nordici ed Europa): PROBLEMA (250 caratteri)
-EQS News: PROBLEMA (248 caratteri)
-MFN (nordici): PROBLEMA (234 caratteri)
+Cision (nordici ed Europa): OK (15456 caratteri)
+EQS News: OK (12754 caratteri)
+MFN (nordici): OK (5530 caratteri)
 
 RIGHE SEGNALATE (parole chiave)
 [Investegate (RNS e altri, UK)] RNS | Jet2 (JET2) | Publication of Prospectus
@@ -20,6 +19,11 @@ RIGHE SEGNALATE (parole chiave)
 [Investegate (RNS e altri, UK)] RNS | Rockwood Strategic (RKW) | Issue of Equity and TVR
 [Investegate (RNS e altri, UK)] RNS | BEXIMCO PHARMACEUTICALS LIMITED (BXP) | Notice of the 49th Annual General Meeting
 [Euronext company news] 14:00 CET Olav Thon Eiendom AS KAPITALFORHØYELSE I OLAV THON EIENDOM AS 35101010 Real Estate Holding and Development Kapital- og stemmerettsendringer | 02 Dec 2026 | 14:00 CET Olav Thon Eiendom AS SHARE CAPITAL INCREASE IN OLAV THON EIENDOM AS 35101010 Real Estate Holding and Development Total number of voting rights and capital
+[Cision (nordici ed Europa)] Huhtamaki reaches CDP Leadership level in Climate Change with an A- score | WED, DEC 02, 2026 14:25 CET | Huhtamaki received an A- score for Climate Change in CDP’s 2026 assessment, placing the company at CDP’s Leadership level. Huhtamaki also maintained B scores for Forests and Water Security.
+[EQS News] Dec 26 | Verbio SE | Annual general meeting 2026 (virtual event)
+[MFN (nordici)] 15:36:00 | Infant Bacterial Therapeutics | IBT publishes information document regarding rights issue
+[MFN (nordici)] 15:36:00 | Infant Bacterial Therapeutics | IBT offentliggör informationsdokument avseende företrädesemission
+[MFN (nordici)] 15:00:00 | AcadeMedia | Bulletin from the Annual General Meeting of AcadeMedia AB (publ)
 
 TESTO COMPLETO DEGLI ELENCHI
 
@@ -60,6 +64,22 @@ Show
 entries
 Filter by source, company or headline
 Time Source Company Announcement
+02 Dec 2026 03:20 PM
+RNS
+IRISH RESIDENTIAL PROPERTIES REIT P IRISH RESIDENTIAL PROPERTIES ORD SHS (0QT8)
+Form 8.3 - IRISH RESIDENTIAL PROPERTIES REIT PLC
+02 Dec 2026 03:20 PM
+RNS
+DCC Energy PLC (DCC)
+Form 8.3 - DCC ENERGY PLC
+02 Dec 2026 03:18 PM
+RNS
+DCC Energy PLC (DCC)
+Form 8.3 - DCC ENERGY PLC
+02 Dec 2026 03:16 PM
+RNS
+Barclays (BARC)
+Irish Form 38.5 B DCC ENERGY PLC
 02 Dec 2026 03:06 PM
 RNS
 HEREFORDSHIRE CAPITAL PLC (60RG)
@@ -244,23 +264,7 @@ SDIC POWER HOLDINGS CO., LTD (SDIC)
 RNS
 DCC Energy PLC (DCC)
 Form 8.3 - DCC Energy plc
-02 Dec 2026 12:49 PM
-RNS
-Rockhopper Exploration (RKH)
-LTIP settlement & scheme closure
-02 Dec 2026 12:45 PM
-RNS
-Aberdeen Group plc (ABDN)
-Share Buyback Programme
-02 Dec 2026 12:40 PM
-RNS
-HON HAI PRECISION INDUSTRY CO. LTD (HHPD)
-Statement on Cyberattack on Certain Group Systems
-02 Dec 2026 12:30 PM
-RNS
-Rockfire Resources (ROCK)
-Updated Corporate Presentation
-Showing 1 to 50 of 268 results
+Showing 1 to 50 of 272 results
 Previous
 1
 2
@@ -272,7 +276,7 @@ Next
 UK 100
 FTSE quotes by TradingView
 Latest Directors Dealings
-28 minutes ago
+38 minutes ago
 City Natural Resources Growth and Income PLC
 1 hour ago
 WPP
@@ -304,6 +308,10 @@ Uses the information solely in relation to the management of their personal fund
 Does not distribute, republish or otherwise provide any information or derived works to any third party in any manner or use or process information or derived works for any commercial purposes.
 Please note, this site uses cookies. Some of the cookies are essential for parts of the site to operate and have already been set. You may delete and block all cookies from this site, but if you do, parts of the site may not work. To find out more about the cookies used on Investegate and how you can manage them, see our Privacy and Cookie Policy
 To continue using Investegate, please confirm that you are a private investor as well as agreeing to our Privacy and Cookie Policy & Terms.
+Your Privacy Protected
+By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts.
+Accept All Cookies Reject All
+Cookies Settings
 
 --- https://www.investegate.co.uk/today-announcements/?page=2 ---
 Welcome
@@ -341,6 +349,22 @@ Show
 entries
 Filter by source, company or headline
 Time Source Company Announcement
+02 Dec 2026 12:49 PM
+RNS
+Rockhopper Exploration (RKH)
+LTIP settlement & scheme closure
+02 Dec 2026 12:45 PM
+RNS
+Aberdeen Group plc (ABDN)
+Share Buyback Programme
+02 Dec 2026 12:40 PM
+RNS
+HON HAI PRECISION INDUSTRY CO. LTD (HHPD)
+Statement on Cyberattack on Certain Group Systems
+02 Dec 2026 12:30 PM
+RNS
+Rockfire Resources (ROCK)
+Updated Corporate Presentation
 02 Dec 2026 12:30 PM
 RNS
 SEGRO (SGRO)
@@ -525,23 +549,7 @@ Form 8.3 - DCC Energy plc
 RNS
 GB Group (GBG)
 Holding(s) in Company
-02 Dec 2026 10:28 AM
-PRN
-Datang International Power Generation Co Ltd. (DAT)
-Monthly Return
-02 Dec 2026 10:26 AM
-RNS
-Galileo Resources (GLR)
-Drill planning advanced for Ferber Property
-02 Dec 2026 10:25 AM
-RNS
-Facilities by ADF (ADF)
-Holding(s) in Company
-02 Dec 2026 10:22 AM
-RNS
-Johnson Service Group (JSG)
-Holding(s) in Company
-Showing 51 to 100 of 268 results
+Showing 51 to 100 of 272 results
 Previous
 1
 2
@@ -553,7 +561,7 @@ Next
 UK 100
 FTSE quotes by TradingView
 Latest Directors Dealings
-28 minutes ago
+38 minutes ago
 City Natural Resources Growth and Income PLC
 1 hour ago
 WPP
@@ -622,6 +630,22 @@ Show
 entries
 Filter by source, company or headline
 Time Source Company Announcement
+02 Dec 2026 10:28 AM
+PRN
+Datang International Power Generation Co Ltd. (DAT)
+Monthly Return
+02 Dec 2026 10:26 AM
+RNS
+Galileo Resources (GLR)
+Drill planning advanced for Ferber Property
+02 Dec 2026 10:25 AM
+RNS
+Facilities by ADF (ADF)
+Holding(s) in Company
+02 Dec 2026 10:22 AM
+RNS
+Johnson Service Group (JSG)
+Holding(s) in Company
 02 Dec 2026 10:21 AM
 RNS
 DCC Energy PLC (DCC)
@@ -806,23 +830,7 @@ Brandberg West Drill Programme Results
 RNS
 Lloyds Banking Group (LLOY)
 Completion of £1 billion Share Buyback Programme
-02 Dec 2026 07:02 AM
-RNS
-Evoke (DI) (EVOK)
-Regulatory and Antitrust Conditions and Timetable
-02 Dec 2026 07:02 AM
-RNS
-Pharos Energy (PHAR)
-Total Voting Rights
-02 Dec 2026 07:01 AM
-RNS
-Schroder Asia Pacific Fund (SDP)
-Dividend Declaration
-02 Dec 2026 07:01 AM
-RNS
-Oxford Metrics (OMG)
-Total Voting Rights
-Showing 101 to 150 of 268 results
+Showing 101 to 150 of 272 results
 Previous
 1
 2
@@ -834,7 +842,7 @@ Next
 UK 100
 FTSE quotes by TradingView
 Latest Directors Dealings
-29 minutes ago
+39 minutes ago
 City Natural Resources Growth and Income PLC
 1 hour ago
 WPP
@@ -903,6 +911,26 @@ Show
 entries
 Filter by source, company or headline
 Time Source Company Announcement
+02 Dec 2026 07:04 AM
+RNS
+Lloyds Banking Group (LLOY)
+Completion of £1 billion Share Buyback Programme
+02 Dec 2026 07:02 AM
+RNS
+Evoke (DI) (EVOK)
+Regulatory and Antitrust Conditions and Timetable
+02 Dec 2026 07:02 AM
+RNS
+Pharos Energy (PHAR)
+Total Voting Rights
+02 Dec 2026 07:01 AM
+RNS
+Schroder Asia Pacific Fund (SDP)
+Dividend Declaration
+02 Dec 2026 07:01 AM
+RNS
+Oxford Metrics (OMG)
+Total Voting Rights
 02 Dec 2026 07:00 AM
 RNS
 BEXIMCO PHARMACEUTICALS LIMITED (BXP)
@@ -1083,27 +1111,7 @@ Half-year Financial Report
 RNS
 Wizz Air Holdings (WIZZ)
 November 2026 Traffic and CO2 Emission Statistics
-02 Dec 2026 07:00 AM
-RNS
-EPE Special Opportunities Limited (DI) (EO.P)
-Transaction in Own Shares
-02 Dec 2026 07:00 AM
-RNS
-Molten Ventures VCT (MVCT)
-Half-year Financial Report
-02 Dec 2026 07:00 AM
-RNS
-BTG Consulting plc (BTG)
-Acquisitions
-02 Dec 2026 07:00 AM
-RNS
-Ariana Resources (AAU)
-Dokwe Project Feasibility Programme Update
-02 Dec 2026 07:00 AM
-RNS
-CAB Payments Holdings 1/3P (WI) (CABP)
-Form 8 - CAB Payments Holdings plc
-Showing 151 to 200 of 268 results
+Showing 151 to 200 of 273 results
 Previous
 1
 2
@@ -1115,7 +1123,7 @@ Next
 UK 100
 FTSE quotes by TradingView
 Latest Directors Dealings
-30 minutes ago
+39 minutes ago
 City Natural Resources Growth and Income PLC
 1 hour ago
 WPP
@@ -1184,6 +1192,26 @@ Show
 entries
 Filter by source, company or headline
 Time Source Company Announcement
+02 Dec 2026 07:00 AM
+RNS
+EPE Special Opportunities Limited (DI) (EO.P)
+Transaction in Own Shares
+02 Dec 2026 07:00 AM
+RNS
+Molten Ventures VCT (MVCT)
+Half-year Financial Report
+02 Dec 2026 07:00 AM
+RNS
+BTG Consulting plc (BTG)
+Acquisitions
+02 Dec 2026 07:00 AM
+RNS
+Ariana Resources (AAU)
+Dokwe Project Feasibility Programme Update
+02 Dec 2026 07:00 AM
+RNS
+CAB Payments Holdings 1/3P (WI) (CABP)
+Form 8 - CAB Payments Holdings plc
 02 Dec 2026 07:00 AM
 RNS
 Celtic (CCP)
@@ -1364,27 +1392,7 @@ Novazza update: positive progress on clearanc...
 GNW
 Eramet SA (0MGV)
 Eramet successfully completes its c. €500 mil...
-02 Dec 2026 07:00 AM
-GNW
-Endeavour Mining (EDV)
-Endeavour Announces Major Kawsara Discovery a...
-02 Dec 2026 07:00 AM
-GNW
-Neuberger Private Equity Partners Limited (NBPE)
-NBPE Announces Transaction in Own Shares
-02 Dec 2026 07:00 AM
-GNW
-Endeavour Mining (EDV)
-Total Voting Rights
-02 Dec 2026 07:00 AM
-GNW
-ICG Enterprise Trust (ICGT)
-Transaction in Own Shares
-02 Dec 2026 07:00 AM
-GNW
-NV Bekaert SA (0OQJ)
-Bekaert achieves ‘A’ leadership score for Cli...
-Showing 201 to 250 of 268 results
+Showing 201 to 250 of 273 results
 Previous
 1
 2
@@ -1396,7 +1404,7 @@ Next
 UK 100
 FTSE quotes by TradingView
 Latest Directors Dealings
-31 minutes ago
+39 minutes ago
 City Natural Resources Growth and Income PLC
 1 hour ago
 WPP
@@ -1465,6 +1473,26 @@ Show
 entries
 Filter by source, company or headline
 Time Source Company Announcement
+02 Dec 2026 07:00 AM
+GNW
+Endeavour Mining (EDV)
+Endeavour Announces Major Kawsara Discovery a...
+02 Dec 2026 07:00 AM
+GNW
+Neuberger Private Equity Partners Limited (NBPE)
+NBPE Announces Transaction in Own Shares
+02 Dec 2026 07:00 AM
+GNW
+Endeavour Mining (EDV)
+Total Voting Rights
+02 Dec 2026 07:00 AM
+GNW
+ICG Enterprise Trust (ICGT)
+Transaction in Own Shares
+02 Dec 2026 07:00 AM
+GNW
+NV Bekaert SA (0OQJ)
+Bekaert achieves ‘A’ leadership score for Cli...
 02 Dec 2026 07:00 AM
 MFN
 Orkla ASA (0FIN)
@@ -1537,7 +1565,7 @@ EQS-Adhoc: AIXTRON SE to initiate a share buy...
 EQS
 Aixtron SE (0NP9)
 EQS-Adhoc: AIXTRON to acquire ALD company ISA...
-Showing 251 to 268 of 268 results
+Showing 251 to 273 of 273 results
 Previous
 1
 2
@@ -1549,7 +1577,7 @@ Next
 UK 100
 FTSE quotes by TradingView
 Latest Directors Dealings
-31 minutes ago
+40 minutes ago
 City Natural Resources Growth and Income PLC
 1 hour ago
 WPP
@@ -1602,7 +1630,7 @@ All News
 Most read today
 Search
 Show all news
-Viewing: 1-20 of 2576232
+Viewing: 1-20 of 2576277
 Page
 1
 of
@@ -1616,169 +1644,168 @@ Date
 Time
 Price
 Change %
-Morgan Stanley & Co.
-GJ03
-Form 8.5 (EPT/RI) - Replacement of SEGRO plc
+Xeros Tech Grp plc
+XSG
+Holding(s) in Company
 Link
 RNS
 02 Dec 2026
-15:13:18
+15:21:41
+1.1
 -
-Trium Capital LLP
--
-Form 8.3 - Ramsdens Holdings plc
-Link
-RNS
-02 Dec 2026
-15:12:17
--
-Trium Capital LLP
--
-Form 8.3 - Rotork plc
-Link
-RNS
-02 Dec 2026
-15:12:02
--
-Janus Henderson Haitong Asia ex-Japan HY £
-TAGH
+EcofinGlobal U&I Tst
+EGL
 Net Asset Value(s)
 Link
-PRN
+RNS
 02 Dec 2026
-15:12:00
-10.894
--
-Morgan StanleyEurope
-4VU3
-Form 8.5 (EPT/RI)-Replacement of Imperial Brands
+15:21:24
+268.0
++1.51%
+Xeros Tech Grp plc
+XSG
+Holding(s) in Company
 Link
 RNS
 02 Dec 2026
-15:11:42
+15:20:40
+1.1
 -
 Nomura Holdings, Inc
 -
-Form 8.3 - EASYJET PLC
+Form 8.3 - BODYCOTE PLC
 Link
 RNS
 02 Dec 2026
-15:10:43
+15:20:37
 -
-Trium Capital LLP
+BlackRock Group
 -
 Form 8.3 - Advanced Medical Solutions Group plc
 Link
 RNS
 02 Dec 2026
-15:10:02
+15:20:00
 -
-Castlebar Capital
+BlackRock Group
 -
-Form 8.3 Gamma Communications PLC
+Form 8.3 - Mobico Group plc
 Link
 RNS
 02 Dec 2026
-15:10:01
+15:20:00
 -
-Janus Henderson Haitong Asia ex-Japan HY $ Acc
-TAHY
-Net Asset Value(s)
+BlackRock Group
+-
+Form 8.3 - Gamma Communications plc
+Link
+RNS
+02 Dec 2026
+15:20:00
+-
+Pentwater Capital Management LP
+-
+Form 8.3 - RHI Magnesita N.V.
 Link
 PRN
 02 Dec 2026
-15:10:00
-8.1635
+15:20:00
 -
-Castlebar Capital
+BlackRock Group
 -
-Form 8.3 Capricorn Energy PLC
+Form 8.3 - Aptitude Software Group plc
 Link
 RNS
 02 Dec 2026
-15:10:00
+15:20:00
 -
-Xtrackers
+BlackRock Group
 -
-Net Asset Value(s)
-Link
-BZN
-02 Dec 2026
-15:09:00
--
-Hargreave Hale AIM 1
-HHV
-Net Asset Value(s)
-Link
-GNW
-02 Dec 2026
-15:08:52
-30.6
--
-Morgan StanleyEurope
-4VU3
-Form 8.5 (EPT/RI) - Replacement of Rotork plc
+Form 8.3 - EasyJet plc
 Link
 RNS
 02 Dec 2026
-15:08:05
+15:20:00
 -
-Golden Prospect Prec
-GPM
-Net Asset Value(s)
+BlackRock Group
+-
+Form 8.3 - Imperial Brands plc
 Link
 RNS
 02 Dec 2026
-15:07:48
-89.9
-+1.01%
-Trium Capital LLP
+15:20:00
 -
-Form 8.3 - Ashtead Technology Holdings plc
+BlackRock Group
+-
+Form 8.3 - Capricorn Energy plc
 Link
 RNS
 02 Dec 2026
-15:07:43
+15:20:00
 -
-Janus Henderson ICAV
+BlackRock Group
 -
-Net Asset Value(s)
-Link
-PRN
-02 Dec 2026
-15:07:00
--
-Franklin Templeton
--
-Form 8.3 - Prologis, Inc
+Form 8.3 - DCC ENERGY PLC
 Link
 RNS
 02 Dec 2026
-15:06:52
+15:20:00
 -
-Jefferies Intl Ltd
+BlackRock Group
 -
-Form 8.3 Tate & Lyle Plc Replacement
+Form 8.3 - IRISH RESIDENTIAL PROPERTIES REIT PLC
 Link
 RNS
 02 Dec 2026
-15:06:45
+15:20:00
 -
-Connexus Homes Ltd
+BlackRock Group
 -
-Directorate change
+Form 8.3 - NextEnergy Solar Fund Limited
 Link
 RNS
 02 Dec 2026
-15:06:14
+15:20:00
 -
-Trium Capital LLP
+BlackRock Group
+-
+Form 8.3 - RHI Magnesita N.V.
+Link
+RNS
+02 Dec 2026
+15:20:00
+-
+BlackRock Group
 -
 Form 8.3 - Mitie Group plc
 Link
 RNS
 02 Dec 2026
-15:06:07
+15:20:00
+-
+BlackRock Group
+-
+Form 8.3 - Rotork plc
+Link
+RNS
+02 Dec 2026
+15:20:00
+-
+BlackRock Group
+-
+Form 8.3 - Intertek Group plc
+Link
+RNS
+02 Dec 2026
+15:20:00
+-
+BlackRock Group
+-
+Form 8.3 - Vesuvius plc
+Link
+RNS
+02 Dec 2026
+15:20:00
 -
 Filters
 Results per page:
@@ -1969,29 +1996,1132 @@ I Accept
 Reject All
 Show Purposes
 
-===== Nasdaq Nordic company news =====
---- https://www.nasdaqomxnordic.com/news/companynews ---
-ERRORE: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.nasdaqomxnordic.com/news/companynews
-Call log:
-navigating to "https://www.nasdaqomxnordic.com/news/companynews", waiting until "domcontentloaded"
-
-
 ===== Cision (nordici ed Europa) =====
 --- https://news.cision.com/ ---
-ERRORE: Page.goto: Navigation to "https://news.cision.com/" is interrupted by another navigation to "chrome-error://chromewebdata/"
-Call log:
-navigating to "https://news.cision.com/", waiting until "domcontentloaded"
-
+US/UK/Canada
+Login
+Get a newsroom About Cision Contact
+Follow us:
+All
+Press releases
+News
+Financial reports
+Media
+Pick a time period
+SEARCH
+Filter options (0 Active)
+View popular View Newsrooms
+All
+Regulatory
+Non-Regulatory
+Subscribe:
+Net Asset Value(s)
+WED, DEC 02, 2026 16:14 CET
+Janus Valuation ISIN Code Shares in Currency Share NET Asset NAV Ex
+Henderson Date Issue Redeemed Value per Dividend
+Haitong since Share Date
+Asia ex Previous
+-Japan Valuation
+High
+Yield
+Corp
+USD Bond
+Screened
+Core
+UCITS
+ETF
+02.12.26 IE000XIITCN5 35,467.00 GBP 0 273,159.16 7.7018
+Janus Henderson Haitong Asia ex-Japan HY £ D
+Net Asset Value(s)
+WED, DEC 02, 2026 16:12 CET
+Janus Valuation ISIN Code Shares in Currency Share NET Asset NAV per Ex
+Henderson Date Issue Redeemed Value Share Dividend
+Haitong since Date
+Asia ex Previous
+-Japan Valuation
+High
+Yield
+Corp
+USD Bond
+Screened
+Core
+UCITS
+ETF
+02.12.26 IE000GETKIK8 1,095,961.00 GBP 0 11,915,159.72 10.8719
+Janus Henderson Haitong Asia ex-Japan HY £
+Net Asset Value(s)
+WED, DEC 02, 2026 16:10 CET
+Janus Valuation ISIN Code Shares in Currency Share NET Asset NAV Ex
+Henderson Date Issue Redeemed Value per Dividend
+Haitong since Share Date
+Asia ex Previous
+-Japan Valuation
+High
+Yield
+Corp
+USD Bond
+Screened
+Core
+UCITS
+ETF
+02.12.26 IE000LZC9NM0 3,054,631.00 USD 0 24,900,656.30 8.1518
+Janus Henderson Haitong Asia ex-Japan HY $ Acc
+Net Asset Value(s)
+WED, DEC 02, 2026 16:07 CET
+[02.12.26]
+TABULA ICAV
+Janus Valuation ISIN Code Shares in Currency Share NET Asset NAV per Ex
+Henderson Date Issue Redeemed Value Share Dividend
+Haitong since Date
+Asia ex Previous
+-Japan Valuation
+High
+Yield
+Corp
+USD Bond
+Screened
+Core
+UCITS
+ETF
+02.12.26 IE000LZC9NM0 3,054,631.00 USD
+Janus Henderson ICAV
+Sectra demonstrates image-linked review of AI-drafted reports in Sectra Reporting to save time and enable a more efficient reporting workflow
+WED, DEC 02, 2026 15:35 CET
+Linköping, Sweden – December 2, 2026 –International medical imaging IT and cybersecurity company Sectra (STO: SECT B) is giving an early look at how radiologists could review, verify and refine findings drafted by vision language models (VLMs) within their existing workflow. The research prototype, which is not commercially available, is on display in booth #8119 at RSNA 2026.
+As AI begins to take on the task of drafting findings, the radiologist's role in reporting could increasingly shift from writing to reviewing. Realizing the potential of this shift requires more
+Talkpool increases holding in Talkpool Sverige AB to 22%
+WED, DEC 02, 2026 15:34 CET
+Talkpool AG (Nasdaq First North Growth Market: TALK) has acquired an additional 4% of the shares in Talkpool Sverige AB for SEK 2.5 million. The purchase raises Talkpool's holding from 18% to 22% and implies a valuation of SEK 62.5 million for 100% of Talkpool Sverige. Crossing the 20% threshold means Talkpool Sverige becomes a participation with significant influence under the Swiss Code of Obligations, and Talkpool will recognize its 22% share in the group accounts.
+Until now, Talkpool's holding was below 20% and was carried as a financial investment. Under Art. 960d para. 3 of the Swiss
+Park Adventures, the New Expansion for Cities: Skylines II, is Available Today
+WED, DEC 02, 2026 15:33 CET
+Free Update Also Adds Numerous Improvements and Fixes to the Base Game
+STOCKHOLM and TAMPERE, Finland – December 2, 2026 – Paradox Interactive and Iceflake Studios today released Park Adventures, a new leisure-themed expansion for the city-building management game Cities: Skylines II. Available today on PC via Steam and Microsoft Store, Park Adventures adds modular parks, zoos, nature reserves, and amusement parks, along with new maps, biomes, and over 100 new assets. The expansion is included in the Cities: Skylines II: Expansion Pass II, and can be purchased separately for a suggested
+Paradox Interactive
+Portfolio Update and Director/PDMR Shareholdings
+WED, DEC 02, 2026 15:26 CET
+Capital for Colleagues plc / EPIC: CFCP / Market: Aquis / Sector: Financials
+2 December 2026
+CAPITAL FOR COLLEAGUES PLC
+(‘Capital for Colleagues’, ‘C4C’ or the ‘Company’)
+PORTFOLIO UPDATE AND DIRECTOR/PDMR SHAREHOLDINGS
+Portfolio Update
+Capital for Colleagues plc, the investment vehicle focused on opportunities in the Employee Owned Business (‘EOB’) sector, is pleased to provide the following update on realisation activity within its portfolio.
+The Company is aware that two of C4C’s investee companies are currently in advanced discussions which could
+Capital for Colleagues Plc
+Invesco Ltd: Form 8.3 - Prologis Inc; Public dealing disclosure
+WED, DEC 02, 2026 15:12 CET
+FORM 8.3
+PUBLIC DEALING DISCLOSURE BY
+A PERSON WITH INTERESTS IN RELEVANT SECURITIES REPRESENTING 1% OR MORE
+Rule 8.3 of the Takeover Code (the “Code”)
+1. KEY
+INFORMATION
+(a) Full name of Invesco Ltd.
+discloser:
+(b) Owner or
+controller of
+interests and
+short
+positions
+disclosed, if
+different
+from 1(a):
+The naming of
+nominee or
+vehicle
+companies is
+insufficient.
+For a trust,
+the
+trustee(s),
+settlor
+Invesco Ltd.
+Epidemic Sound partners with Roblox to bring royalty-free music to games and on-platform creator content
+WED, DEC 02, 2026 15:00 CET
+Driven by creator demand, the partnership brings royalty-free music from Epidemic Sound's artist community to Roblox games and Moments, expanding access to fully licensed music while helping artists reach new audiences.
+Stockholm, Sweden, December 2, 2026 – Epidemic Sound, the world's leading soundtracking platform, today announced a partnership with Roblox that brings its catalog of human-made music to Roblox's Creator Store and Moments, a tab in the Roblox app where players can watch gameplay captures, discover and jump into games. The integration gives game creators access to fully
+Saga Pure ASA: Extension of the offer period in the share buyback offer
+WED, DEC 02, 2026 14:36 CET
+NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION, IN WHOLE OR IN PART, DIRECTLY OR INDIRECTLY, INTO OR WITHIN ANY JURISDICTION IN WHICH THE RELEASE, PUBLICATION OR DISTRIBUTION WOULD BE UNLAWFUL OR WOULD REQUIRE REGISTRATION OR OTHER MEASURES.
+(Oslo, Norway, 2 December 2026)
+Reference is made to the stock exchange announcement published by Saga Pure ASA (SAGA) (the "Company") on 19 November 2026 regarding the buyback program of existing shares in the Company, conducted as a block order through the trading system of Euronext Oslo Børs at NOK 1.66 per share (the "Offer").
+The board of
+JY Holding AB (publ) receives consent from the bondholders in the written procedure regarding its outstanding senior secured bonds 2024/2027 (ISIN: SE0019070863)
+WED, DEC 02, 2026 14:31 CET
+JY Holding AB (publ) ("JumpYard" or the "Company") announced on 13 November 2026 that the Company had initiated a written procedure (the "Written Procedure") under its outstanding bond loan 2024/2027 with ISIN SE0019070863 (the "Bonds") in accordance with the terms and conditions of the Bonds (the "Terms and Conditions") in order to obtain the bondholders' consent to make certain amendments to the Terms and Conditions, as further described in the notice of the Written Procedure (the “Notice”). The Notice is available on the Company's website.
+JumpYard hereby announces that a sufficient
+#26-95 Tick size adjustment Foremont Group AB
+WED, DEC 02, 2026 14:31 CET
+The tick size table applicable to the shares in Foremont Group AB will be adjusted with effect from December 3, 2026.
+Please note that all orders in the affected order book will be deleted after the close of trading on December 2, 2026.
+Information regarding the affected instruments:
+Listing name: Foremont Group
+Exchange symbol: FOMO
+ISIN-code: SE0030264636
+CFI-code: ESVUFR
+FISN-code: FOREMONTGR/SH
+Instrument-ID: PSAX
+New tick size table/liquidity band: 2
+Number of issued shares: 8 740 314
+Market-ID: NSME
+Segment-ID: NSSE
+For more
+Huhtamaki reaches CDP Leadership level in Climate Change with an A- score
+WED, DEC 02, 2026 14:25 CET
+Huhtamaki received an A- score for Climate Change in CDP’s 2026 assessment, placing the company at CDP’s Leadership level. Huhtamaki also maintained B scores for Forests and Water Security.
+CDP, a global non-profit organization, annually measures how well organizations understand and manage their environmental impacts. Huhtamaki’s results demonstrate increasing maturity in environmental governance, risk management, and supply chain transparency. Key factors contributing to the improved score in the Climate Change category include Huhtamaki’s updated climate targets, progress in
+EQT Life Sciences leads Relief Cardiovascular's oversubscribed USD 62 million Series B financing
+WED, DEC 02, 2026 14:15 CET
+· EQT Life Sciences is investing in Relief Cardiovascular, a US-based medical device company developing a first-of-its-kind therapy to address persistent congestion in patients with heart failure, a condition with limited treatment options
+· The financing will support a global feasibility study and preparations for a pivotal study evaluating the Relief System, a valve-and-sensor implant combining continuous hemodynamic monitoring with on-demand therapy, following promising early clinical results
+· EQT Life Sciences will draw on its experience supporting cardiovascular and medical device
+Patria demonstrates new unmanned aerial systems and drone capabilities
+WED, DEC 02, 2026 14:00 CET
+Patria has successfully demonstrated new unmanned aerial systems (UAS) and related capabilities together with its partners at a closed demonstration event at a training area in Finland. The event showcased several aerial systems with Patria’s planned future joint venture partner, Ukrainian General Cherry, and introduced the new Patria SWARMR, a next-generation AI-enabled unmanned aerial system powered by NestOS, the adaptive operating system by NestAI, a European AI lab for defence.
+The planned joint venture between Patria and General Cherry will offer scalable, battle-proven drone
+Notification of major shareholding
+WED, DEC 02, 2026 13:51 CET
+Company Announcement
+2 December 2026
+Announcement No. 22
+With reference to Section 30 of the Danish Capital Markets Act, NKT A/S has received a major shareholder notification from BlackRock, Inc.
+The notification states that the voting rights attached to shares attributed to BlackRock Investment Management (UK) Limited, a controlled undertaking of BlackRock, Inc., have increased above the 5% notification threshold to 5.04%.
+BlackRock Investment Management (UK) Limited’s current aggregate position amounts to 5.59% of the share capital and voting rights in NKT A/S, comprising 5.04% of
+Epiroc achieves highest rating from CDP for its climate work
+WED, DEC 02, 2026 13:50 CET
+Stockholm, Sweden: Epiroc AB, a leading productivity and sustainability partner for the mining and infrastructure industries, has for the first time received the highest rating, A, on climate change from the Carbon Disclosure Project (CDP), a leading global environmental non-profit organization. The rating recognizes Epiroc’s leadership in environmental transparency and climate action.
+“We are proud to receive the highest rating on our climate work from CDP,” says Helena Hedblom, Epiroc’s President and CEO. “We continue to work hard on our sustainability goals, and this rating reflects our
+GomSpace expands into the United Kingdom to accelerate international growth
+WED, DEC 02, 2026 13:50 CET
+New UK presence strengthens GomSpace’s access to one of Europe’s key space and defense markets and supports the company’s strategy for continued international expansion and profitable growth.
+GomSpace today announces the establishment of a new subsidiary in the United Kingdom, marking another step in the company’s international expansion and long-term growth strategy.
+The establishment of GomSpace UK will strengthen the company’s local presence and position GomSpace closer to customers, partners and opportunities in the UK space and defense ecosystem. A local presence is particularly
+Scandi Standard receives highest CDP climate rating for third consecutive year
+WED, DEC 02, 2026 13:47 CET
+Scandi Standard has received an A rating for Climate from the global non-profit organisation CDP (Carbon Disclosure Project) for the third consecutive year. An A is the highest score in CDP’s scoring system and is awarded to companies that meet its criteria for leadership in areas including transparency and climate management. In this year’s assessment, Scandi Standard also received B ratings for Forests and Water.
+– Receiving an A for Climate for the third year in a row is an important recognition of our systematic, long-term climate work. It reflects the efforts taking
+Advenica wins order worth 2.1 million SEK from Northern European authority
+WED, DEC 02, 2026 13:35 CET
+Advenica has won an order on its Data Diode offering from an existing Northern European authority customer, valued at SEK 2.1 million.
+Data diodes are essential for ensuring one-way data transfer between the most critical systems. Advenica’s hardware-based data diodes meet the demands of customers with the highest security requirements.
+The order includes data diodes for immediate delivery together with 3-year Maintenance and Support Agreement. A 3-year extension of MSAs for previously sold products is also part of the deal. All MSAs are valid from 2027.
+This continued trust from our
+Read more of what you love this Christmas with a Readly Giftcard
+WED, DEC 02, 2026 13:32 CET
+Christmas shopping is here but whilst the elves are scurrying around making gifts a plenty, what do you get the person who is notoriously tricky to buy for? There’s no better gift than one that nurtures hobbies and passions and inspires friends and family to read more about what they love. A subscription to Readly , the digital magazine and newspaper app, is the perfect gift this Christmas and will keep on giving well into 2027.
+With thousands of titles to choose from, ease of access and the most sustainable way to read, a Readly Giftcard will
+Freetrailer signs five-year agreement with German DIY chain tedox and rolls out across Germany
+WED, DEC 02, 2026 13:26 CET
+Freetrailer Group A/S has won the German DIY chain tedox KG with an exclusive five-year agreement. The partnership has so far included a pilot with 30 trailers at 15 stores, while the new agreement covers a planned rollout of 218 trailers across up to 130 locations. The agreement strengthens Freetrailer’s position in the German DIY market and supports the company’s targeted expansion, with a particular focus on North Rhine-Westphalia (NRW).
+A stronger foothold in the German market
+Over the past six months, Freetrailer has run a pilot project and delivered the best overall
+Gentoo Media - Notification of trade
+WED, DEC 02, 2026 13:24 CET
+MJ Foundation Fundacja Rodzinna, an entity closely associated with Mateusz Juroszek (Board Member and primary insider of Gentoo Media Inc.), yesterday acquired 28 500 shares in Gentoo Media at an average price of SEK 3.866463 per share.
+Following this transaction, MJ Foundation Fundacja Rodzinna holds 22 744 732 shares, representing 16,88% of the total outstanding shares and voting rights in Gentoo Media Inc. Total holdings by close associates of Mateusz Juroszek now stand at 29 187 758 shares.
+For further information, please contact:
+Sebastian Mortensen, Investor Relations,
+Back to top
+©Cision
+Privacy statement | Cookies | About | Content Policy | Contact
 
 ===== EQS News =====
 --- https://www.eqs-news.com/ ---
-ERRORE: Page.goto: Navigation to "https://www.eqs-news.com/" is interrupted by another navigation to "https://news.cision.com/"
-Call log:
-navigating to "https://www.eqs-news.com/", waiting until "domcontentloaded"
-
+Why we use cookies
+With your agreement, we and our 2 partners use cookies or similar technologies to store, access, and process personal data like your visit on this website, IP addresses and cookie identifiers. Some partners do not ask for your consent to process your data and rely on their legitimate business interest. You can withdraw your consent or object to data processing based on legitimate interest at any time by clicking on “Learn More” or in our Privacy Policy on this website.
+We and our partners process data for the following purposes:
+Marketing, Necessary, Personalised advertising and content, advertising and content measurement, audience research and services development, Store and/or access information on a device
+Learn more
+Necessary cookies only
+Sounds good. Accept.
+NEWS
++ EVENTS
+FEED
+WATCH LIST
+LOG IN
+RECENTLY VIEWED NEWS
+RECENTLY VIEWED COMPANIES
+SEARCH RESULTS OF NEWS
+SHOW ALL
+SEARCH RESULTS OF COMPANIES
+SHOW ALL
+SEARCH RESULTS OF EVENTS
+SHOW ALL
+REALTIME NEWS FEED
+MY WATCHLISTS NEWS
+ALL
+AD-HOC
+REPORTS
+RESEARCH
+ADVANCED FILTER
+NEWS FUNCTIONS
+
+Add to favorite list
+ADDITIONAL FUNCTIONS
+
+Add to watchlist
+
+Show Company Info
+
+Share price chart
+2 December 2026
+16:21
+Delivery Hero SE
+Voting rights Announcements
+€ 37.01
++0.03%
+
+16:17
+Fresenius Medical Care AG
+Voting rights Announcements
+€ 36.88
+-0.35%
+
+16:16
+Delivery Hero SE
+Voting rights Announcements
+€ 37.01
++0.03%
+
+16:15
+Vaudoise Assurances
+Corporate
+DE
+Niroline gewinnt «PRÊT? PARTEZ, PITCH!» mit der Unterstützung der Vaudoise Versicherungen
+CHF 753.00
++0.40%
+
+16:07
+Fresenius Medical Care AG
+Total voting rights
+: Release according to Article 41 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution
+€ 36.88
+-0.35%
+
+16:00
+Starcom Holding AD
+Ad-hoc
+Starcom Holding AD: Interim condensed consolidated statement_ Q3_2026
+-
+
+16:00
+Metro Bank PLC
+UK Regulatory
+Board Update
+-
+
+16:00
+Mayr-Melnhof Karton AG
+Corporate
+Mayr-Melnhof Karton AG: Mayr-Melnhof Karton AG on CDP’S “A list” for Climate Change and Water Security
+€ 70.50
+-2.08%
+
+16:00
+Metro Bank PLC
+UK Regulatory
+Holding(s) in Company
+-
+
+15:40
+National Comprehensive Cancer Network
+Corporate
+DE
+NCCN erweitert Online-Leitlinien zur Krebsbehandlung um KI-Suche
+-
+
+15:39
+Schutzgemeinschaft der Kapitalanleger e.V.
+Corporate
+DE
+Webinar des gemeinsamen Vertreters der Anleihe 2024/2029 der ABO Energy GmbH & Co. KGaA am 09.12.2026 um 14 Uhr
+-
+
+15:33
+LEG Immobilien SE
+Voting rights Announcements
+€ 53.20
++1.24%
+
+15:20
+Peking University HSBC Business School (PHBS)
+Corporate
+DE
+Neue Studie nutzt Schiffsverfolgungsdaten, um steigende Preise zu erklären
+-
+
+15:00
+tZERO
+Corporate
+tZERO and Augment Partner to Expand Access to Pre-IPO Investments
+-
+
+14:24
+Search Atlas
+Corporate
+Federal Hemp THC Rules Take Effect Dec. 11 for Georgia Patients
+-
+
+14:20
+XTEP
+Corporate
+DE
+XTEP 2000KM GEN 6 MACHT PLATTENLOSES GESCHWINDIGKEITSTRAINING FÜR ALLE ZUGÄNGLICH
+-
+
+14:20
+Freddie’s Flowers
+Corporate
+DE
+Blumige Geschenkideen von Freddie’s Flowers für Weihnachten 2026
+-
+
+14:10
+2026 Understanding China Conference
+Corporate
+2026 Understanding China Conference Opens in Guangzhou; Li Shulei Reads Xi Jinping’s Reply Letter and Delivers Keynote Address
+-
+
+14:07
+ADM Endeavors
+Corporate
+ADM Endeavors (OTCQB: ADMQ) Passes Its Full-Year 2025 Revenue in Eleven Months as Preliminary 2026 Revenue Reaches $5.66 Million, Up 7.7%
+-
+
+14:05
+Quantinuum
+Corporate
+Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding
+-
+
+14:05
+Piramal Pharma Solutions
+Corporate
+DE
+Piramal Pharma Solutions erweitert die Produktionskapazität für Wirkstoffe in seinem Werk in Digwal, Indien
+-
+
+14:01
+Pittler Maschinenfabrik AG
+Related Party Transactions
+DE
+Pittler Maschinenfabrik Aktiengesellschaft: Veröffentlichung gemäß § 111c AktG mit dem Ziel der europaweiten Verbreitung
+-
+
+14:00
+Rational AG
+Directors’ Dealings
+RATIONAL Aktiengesellschaft: Nikolas Graser, buy
+€ 630.50
++2.69%
+
+13:45
+Zalando SE
+Directors’ Dealings
+Zalando SE: David Schröder, Sale of 7,522 shares to cover taxes and costs in connection with the settlement of exercised virtual Performance Options from the Zalando Ownership Plan 2023
+€ 29.21
++0.90%
+
+13:45
+Zalando SE
+Directors’ Dealings
+Zalando SE: David Schröder, Sale of 1,500 shares to cover taxes and costs in connection with the settlement of exercised virtual Performance Options from the Zalando Ownership Plan 2023
+€ 29.21
++0.90%
+
+13:45
+Zalando SE
+Directors’ Dealings
+Zalando SE: David Schröder, Acquisition of 16,889 shares through the exercise of virtual Performance Options from the [Plan type] [Year] at the market price at the time of exercising the options
+€ 29.21
++0.90%
+
+13:44
+PLANOPTIK AG
+Corporate
+PLANOPTIK AG: Business Performance and Outlook
+€ 6.20
+-8.01%
+
+13:35
+DeFi Technologies Inc.
+Corporate
+DeFi Technologies Provides November Corporate Update: Valour Posts Approximately $9.5 Million in Preliminary Inflows as US Spot Bitcoin ETFs See Record Monthly Outflows
+-
+
+13:30
+Holcim Ltd.
+Corporate
+Holcim secures acclaimed CDP ‘A’ rankings for climate and water leadership
+CHF 76.92
++0.81%
+
+13:25
+Waterdrop Inc.
+Corporate
+Waterdrop Releases Q3 2026 Financial Results: AI Deepens Business Synergies and Consolidates High-Quality Growth
+-
+
+12:48
+DEFAMA Deutsche Fachmarkt AG
+Corporate
+DE
+DEFAMA schließt Aktienrückkauf erfolgreich ab
+€ 18.00
++1.41%
+
+12:30
+Huawei Digital Power
+Corporate
+Yalong River Hydropower Development Company, Ltd. and Huawei Jointly Win Emerging Solution Award in UN-led Global Call for Sustainable Industrial AI-Powered Solutions
+-
+
+12:15
+KARSAN OTOMOTİV SAN.VE TİC.A.Ş.
+Corporate
+Karsan Accelerates Its Growth in Italy with New Tender Wins Across Four Different Categories
+-
+
+12:05
+Cognizant Technology Solutions Corporation
+Corporate
+Cognizant Acquires illumifin, Extending its AI Builder Strategy into Agentic Operations for Long-Term Care and Insurance Administration
+-
+
+12:05
+Corsearch
+Corporate
+One in six consumers turn their back on the genuine brand after buying a counterfeit, Corsearch report reveals
+-
+
+12:02
+Your Family Entertainment AG
+Ad-hoc
+DE
+Your Family Entertainment AG: Your Family Entertainment AG prüft Rückzug vom regulierten Markt (Delisting)
+€ 0.76
++16.92%
+
+11:57
+TAKKT AG
+Voting rights Announcements
+€ 2.06
+-0.48%
+
+11:30
+Zalando SE
+Directors' Dealings
+Zalando SE: Aktieselskabet af 1.2.2017, buy
+€ 29.21
++0.90%
+
+11:30
+Zalando SE
+Directors' Dealings
+Zalando SE: Aktieselskabet af 1.2.2017, buy
+€ 29.21
++0.90%
+
+11:30
+Zalando SE
+Directors' Dealings
+Zalando SE: Aktieselskabet af 1.2.2017, buy
+€ 29.21
++0.90%
+
+11:30
+Zalando SE
+Directors' Dealings
+Zalando SE: Aktieselskabet af 1.2.2017, buy
+€ 29.21
++0.90%
+
+11:30
+Zalando SE
+Directors' Dealings
+Zalando SE: Aktieselskabet af 1.2.2017, buy
+€ 29.21
++0.90%
+
+11:30
+Zalando SE
+Directors' Dealings
+Zalando SE: Aktieselskabet af 1.2.2017, buy
+€ 29.21
++0.90%
+
+11:30
+Zalando SE
+Directors' Dealings
+Zalando SE: Aktieselskabet af 1.2.2017, buy
+€ 29.21
++0.90%
+
+11:30
+Zalando SE
+Directors' Dealings
+Zalando SE: Aktieselskabet af 1.2.2017, buy
+€ 29.21
++0.90%
+
+11:30
+Zalando SE
+Directors' Dealings
+Zalando SE: Aktieselskabet af 1.2.2017, buy
+€ 29.21
++0.90%
+
+11:30
+Zalando SE
+Directors' Dealings
+Zalando SE: Aktieselskabet af 1.2.2017, buy
+€ 29.21
++0.90%
+
+11:30
+Zalando SE
+Directors' Dealings
+Zalando SE: Aktieselskabet af 1.2.2017, buy
+€ 29.21
++0.90%
+
+11:30
+Zalando SE
+Directors' Dealings
+Zalando SE: Aktieselskabet af 1.2.2017, buy
+€ 29.21
++0.90%
+
+11:30
+Zalando SE
+Directors' Dealings
+Zalando SE: Aktieselskabet af 1.2.2017, buy
+€ 29.21
++0.90%
+
+11:30
+Huawei
+Corporate
+Huawei Honors Over 70,000 Internal and Partner Employees as HarmonyOS Crosses 100-Million-Device Milestone
+-
+
+11:24
+HENSOLDT AG
+Voting rights Announcements
+€ 88.62
++4.53%
+
+10:55
+Adtran Holdings, Inc.
+Voting rights Announcements
+€ 4.50
+-0.73%
+
+10:51
+NanoRepro AG
+Corporate
+DE
+NanoRepro AG stellt personelle Weichen für die Umsetzung der Plattformstrategie - Neuer Chief Strategy Officer , markenübergreifende Marketingleitung und Gründerinnen-Know-how für den Aufsichtsrat
+€ 1.36
++2.26%
+
+10:21
+Sartorius Stedim Biotech SA
+FR Regulatory
+Sartorius Stedim Biotech SA: DECLARATION RELATIVE TO THE NUMBER OF SHARES AND VOTING RIGHTS MAKING UP THE ISSUED CAPITAL
+€ 229.60
++0.26%
+
+10:18
+Search Atlas
+Corporate
+How an Arizona Disability Attorney Helps Claimants Prepare for Each Stage
+-
+
+10:17
+Deutsche Pfandbriefbank AG
+Ad-hoc
+Deutsche Pfandbriefbank AG: pbb to offer repurchase of SEK Mortgage Pfandbriefe
+€ 2.76
++1.62%
+
+10:00
+IONOS Group SE
+Directors' Dealings
+IONOS Group SE: Dr. Jens-Christian Reich, Acquisition of shares related to a stock-based compensation plan (Stock Appreciation Rights)
+€ 37.38
++3.26%
+
+10:00
+MCH Group AG
+Corporate
+DE
+Neue Fachmesse Basilia bringt Schmuck, Edelsteine und Uhren aus aller Welt nach Basel
+CHF 6.86
++0.88%
+
+10:00
+Novartis Pharma GmbH
+Corporate
+DE
+Digitale Therapiebegleitung bei Brustkrebs: Novartis, das TUM Klinikum Rechts der Isar und OnkoPass starten Pilotprojekt
+-
+
+10:00
+Smartbroker Holding AG
+Media
+DE
+Altersvorsorgedepot: SMARTBROKER+ startet Standarddepots mit Xtrackers, Vanguard und UBS - plus freies Depot mit breitem Anlageuniversum
+€ 6.98
+-0.29%
+
+10:00
+AIXTRON SE
+Voting rights Announcements
+€ 28.59
+-0.10%
+
+10:00
+GEA Group AG
+Voting rights Announcements
+€ 70.40
++0.43%
+
+09:52
+RM PLC
+UK Regulatory
+RM plc: Holding(s) in Company
+GBX 96.80
++0.73%
+
+NEW EVENTS
+PAST EVENTS
+EVENTS
+WEBCASTS
+Financial Events Directly From The Source
+EVENT FUNCTIONS
+
+Add to favorite list
+ADDITIONAL FUNCTIONS
+
+Add to watchlist
+
+Show Company Info
+
+Share price chart
+02
+Dec 26
+LEG Immobilien SE
+UBS Global Real Estate Conference, London
+02
+Dec 26
+AUMOVIO SE
+Goldman Sachs Annual Industrials & Autos Week
+02
+Dec 26
+MLP SE
+Berenberg European Conference
+Windsor
+02
+Dec 26
+Borussia Dortmund GmbH & Co. KGaA
+Edison Roadshow – Company Presentation (virtual)
+02
+Dec 26
+Redcare Pharmacy N.V.
+Berenberg European Conference London
+02
+Dec 26
+Aurubis AG
+Publication Annual Financial Report
+02
+Dec 26
+INFICON Holding AG
+Bank of America Virtual Fieldtrip
+virtual
+02
+Dec 26
+Advanced Energy Industries, Inc.
+UBS Global Technology and AI Conference in Scottsdale
+03
+Dec 26
+Redcare Pharmacy N.V.
+MPCM NDR Frankfurt
+03
+Dec 26
+Ottobock SE & Co. KGaA
+Berenberg European Conference
+London
+03
+Dec 26
+VINCORION SE
+European Conference London – Berenberg
+03
+Dec 26
+Einhell Germany AG
+Berenberg European Conference
+London, England
+02
+Dec 26
+Amphastar Pharmaceuticals, Inc.
+Piper Sandler 2026 Healthcare Conference
+03
+Dec 26
+Dollar General Corporation
+Dollar General Corporation Third Quarter 2026 Financial Results
+04
+Dec 26
+Verbio SE
+Annual general meeting 2026 (virtual event)
+07
+Dec 26
+TKMS AG & Co. KGaA
+Publication Annual Financial Report
+07
+Dec 26
+tk accelis Group AG & Co. KGaA
+Preliminary annual financial results 2025/2026
+Essen
+07
+Dec 26
+Stabilus SE
+Annual Report 2026
+08
+Dec 26
+ThyssenKrupp AG
+Annual Report 2025/2026 (October to September)
+08
+Dec 26
+ThyssenKrupp AG
+Conference Call with analysts and investors
+08
+Dec 26
+ThyssenKrupp AG
+Annual Report 2025/2026 (October to September)
+08
+Dec 26
+ThyssenKrupp AG
+Conference Call with analysts and investors
+08
+Dec 26
+KKR & Co. Inc
+Goldman Sachs 2026 Financial Services Conference
+08
+Dec 26
+Ottobock SE & Co. KGaA
+Jefferies Roadshow (NDR)
+Chicago, Boston, New York
+09
+Dec 26
+TenneT GmbH & Co. KG
+ING Schuldschein Market Meetup
+Frankfurt
+09
+Dec 26
+TUI AG
+Balance Sheet Press Conference
+09
+Dec 26
+TUI AG
+Analyst Conference
+09
+Dec 26
+TUI AG
+Publication Annual Financial Report
+09
+Dec 26
+TenneT GmbH & Co. KG
+CACIB Global Sustainable Finance Conference
+Paris
+09
+Dec 26
+Dürr Aktiengesellschaft
+Capital Markets Day for institutional investors and analysts on December 9 & 10, 2026
+Bietigheim-Bissingn
+09
+Dec 26
+Ares Management LLC
+Goldman Sachs Financial Services Conference 2026
+10
+Dec 26
+Yue Yuen Industrial (Holdings) LTD
+Monthly Revenue for November 2026
+10
+Dec 26
+technotrans SE
+CIC CIB Forum
+virtual
+10
+Dec 26
+UmweltBank Aktiengesellschaft
+Conference Call
+10
+Dec 26
+Douglas AG
+Publication of the Q4/FY 2025/2026 Results
+https://douglas.group/en/investors/publications
+10
+Dec 26
+Private Equity Holding AG
+Net asset value as of Nov 30, 2026
+10
+Dec 26
+SCHOTT Pharma AG & Co. KGaA
+Annual Report (FY 2026)
+10
+Dec 26
+Carl Zeiss Meditec AG
+Publication Annual Financial Report
+tbd
+10
+Dec 26
+Birkenstock Holding plc
+BIRKENSTOCK Holding plc Q4 and full fiscal FY 2026 Earnings Call
+14
+Dec 26
+Scherzer & Co. AG
+Analyst Conference
+DAX
++1.01%
+TecDAX
++0.57%
+MDAX
++1.23%
+SDAX
++0.73%
+Language (EN)
+Legal Notice
+Data Protection
+ABOUT US
+CONTACT
+X
+DATA PROTECTION NOTICE
+COOKIE POLICY
+LEGAL NOTICE
+MANAGE COOKIE PREFERENCES
+TERMS AND CONDITIONS
 
 ===== MFN (nordici) =====
 --- https://mfn.se/all/s ---
-ERRORE: Page.goto: Navigation to "https://mfn.se/all/s" is interrupted by another navigation to "https://www.eqs-news.com/"
-Call log:
-navigating to "https://mfn.se/all/s", waiting until "domcontentloaded"
+Pressmeddelanden
+Om oss
+Kontakt
+Privacy Policy
+Login
+Logga in med X
+Login
+Inställningar
+Split view
+Dark Mode
+Sound
+Intresserad av platformen MFN för nyhetsdistribution?
+Läs mer
+Boka demo
+Logga in som bolag
+Onsdag 2 December | 16:22:58 Europe / Stockholm
+Svenska | English
+LISTOR
+SEKTOR
+TYP
+SPRÅK
+Rensa
+2026-12-02
+16:20:00
+NOBA Bank Group AB (publ)
+NOBA Bank Group AB (publ) has successfully issued Additional Tier 1 notes
+2026-12-02
+16:20:00
+NOBA Bank Group AB (publ)
+NOBA Bank Group AB (publ) har framgångsrikt emitterat Additional Tier 1-obligationer
+2026-12-02
+16:20:00
+Swedish National Debt Office
+Auction details government bonds
+2026-12-02
+16:15:00
+Endomines Finland
+Endomines Finland Oyj - Johdon liiketoimet - Kakkonen – Joensuun Kauppa ja Kone Oy
+2026-12-02
+16:15:00
+Endomines Finland
+Endomines Finland Plc - Managers' Transactions – Kakkonen – Joensuun Kauppa ja Kone Oy
+2026-12-02
+16:11:07
+Finansinspektionen
+Finansinspektionen: Flaggningsmeddelande i Munters Group AB
+2026-12-02
+16:01:54
+BlueNord
+BNOR: NOTIFICATION OF MAJOR HOLDINGS
+2026-12-02
+16:00:00
+AIK Fotboll
+Kazper Karlsson lämnar AIK Fotboll
+2026-12-02
+15:59:44
+Himalaya Shipping
+HSHP: NOTIFICATION OF MAJOR HOLDINGS
+2026-12-02
+15:53:19
+Føroya Banki
+Moody’s affirms ratings and changes issuer rating outlook to stable
+2026-12-02
+15:51:31
+BlueNord
+BNOR: NOTIFICATION OF MAJOR HOLDINGS
+2026-12-02
+15:49:00
+Gapwaves
+Gapwaves and Valeo sign Memorandum of Understanding – taking the next step towards a significant new high-volume program
+2026-12-02
+15:49:00
+Gapwaves
+Gapwaves och Valeo tecknar avsiktsförklaring – tar nästa steg mot ett nytt betydande högvolymprogram
+2026-12-02
+15:45:00
+Kesla
+Kesla Oyj: Arvopaperimarkkinalain 9 luvun 10 pykälän mukainen ilmoitus omistusosuuden muutoksesta
+2026-12-02
+15:36:00
+Infant Bacterial Therapeutics
+IBT publishes information document regarding rights issue
+2026-12-02
+15:36:00
+Infant Bacterial Therapeutics
+IBT offentliggör informationsdokument avseende företrädesemission
+2026-12-02
+15:35:00
+Sectra
+Sectra demonstrates image-linked review of AI-drafted reports in Sectra Reporting to save time and enable a more efficient reporting workflow
+2026-12-02
+15:35:00
+Sectra
+Sectra visar bildkopplad granskning av AI-utkast i Sectra Reporting för effektivare arbetsflöden
+2026-12-02
+15:34:37
+TalkPool
+TalkPool AG: Talkpool increases holding in Talkpool Sverige AB to 22%
+2026-12-02
+15:32:00
+Integrum
+Integrum's OPRA Implant System selected for more than half of procedures in Ukrainian pilot program – first surgery completed
+2026-12-02
+15:32:00
+Integrum
+Integrums OPRA Implant System valt för mer än hälften av ingreppen i ukrainskt pilotprogram – första operationen genomförd
+2026-12-02
+15:30:00
+IMHO Intermedia House
+Kunskapshuset Förlag släpper den viktiga boken Att öppna sitt hem och hjärta
+2026-12-02
+15:19:17
+Novonesis
+Trading by management and close relations of management
+2026-12-02
+15:16:36
+Finansinspektionen
+Finansinspektionen: Flaggningsmeddelande i Svenska Cellulosa Aktiebolaget SCA
+2026-12-02
+15:15:00
+Orkla
+Orkla ASA – salg fra egenbeholdning i ORK89 (ISIN NO0012862772, 2023-2028)
+2026-12-02
+15:15:00
+Orkla
+Orkla ASA – sale from own account in ORK89 (ISIN NO0012862772, 2023-2028)
+2026-12-02
+15:07:57
+Finansinspektionen
+Finansinspektionen: Flaggningsmeddelande i AB Sagax
+2026-12-02
+15:05:00
+Lifco AB (publ)
+Lifco acquires EKL in Germany
+2026-12-02
+15:05:00
+Lifco AB (publ)
+Lifco förvärvar EKL i Tyskland
+2026-12-02
+15:00:00
+AIK Fotboll
+AIK Fotboll ansöker om byte av marknadsplats för dess aktie
+2026-12-02
+15:00:00
+AcadeMedia
+Kommuniké från årsstämma i AcadeMedia AB (publ)
+2026-12-02
+15:00:00
+AcadeMedia
+Bulletin from the Annual General Meeting of AcadeMedia AB (publ)
+2026-12-02
+15:00:00
+Enento Group
+Enento Group Plc – Managers’ transactions – Forsberg
+2026-12-02
+15:00:00
+Enento Group
+Enento Group Oyj – Johdon liiketoimet – Forsberg
+2026-12-02
+14:45:00
+Alligator Bioscience
+Alligator Bioscience comments on Henlius dosing first patient in Phase 2 study of HLX22 in HER2-positive colorectal cancer
+2026-12-02
+14:45:00
+Alligator Bioscience
+Alligator Bioscience kommenterar doseringen av första patienten i Henlius fas 2-studie med HLX22 vid HER2-positiv kolorektalcancer
+2026-12-02
+14:44:41
+Finansinspektionen
+Finansinspektionen: Flaggningsmeddelande i Svenska Cellulosa Aktiebolaget SCA
+2026-12-02
+14:36:27
+Saga Pure
+Saga Pure ASA: Extension of the offer period in the share buyback offer
+2026-12-02
+14:34:41
+Finansinspektionen
+Finansinspektionen: Flaggningsmeddelande i Bilia AB
+2026-12-02
+14:32:58
+Elopak
+ELO: Ny rente
+2026-12-02
+14:32:06
+Finansinspektionen
+Finansinspektionen: Flaggningsmeddelande i Hexagon Aktiebolag
+2026-12-02
+14:25:00
+Huhtamäki
+Huhtamäki Oyj: Huhtamaki reaches CDP Leadership level in Climate Change with an A- score
+2026-12-02
+14:25:00
+Huhtamäki
+Huhtamäki Oyj: Huhtamäki nousi CDP:n ilmastoarvioinnissa tasolle A-
+2026-12-02
+14:20:37
+Finansinspektionen
+Finansinspektionen: Flaggningsmeddelande i Essity Aktiebolag (publ)
+2026-12-02
+14:20:35
+Aasen Sparebank
+AASB: Nøkkelinformasjon ved delvis innfrielse av obligasjonslån AASB31 PRO
+2026-12-02
+14:20:00
+RanLOS
+First BeamForce 42 system installed in South Korea
+2026-12-02
+14:20:00
+RanLOS
+Första BeamForce 42-systemet installerat i Sydkorea
+2026-12-02
+14:19:58
+Aasen Sparebank
+Aasen Sparebank: utstedelse av nytt senior obligasjonslån
+VISA FLER
+Den här websidan använder cookies för att ge dig den bästa upplevelsen av sidan. Läs mer
+Acceptera cookies
+MFN - en produkt från
+Hemsida
+Karriär
+LinkedIn
