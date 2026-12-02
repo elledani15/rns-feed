@@ -23,8 +23,6 @@ SOURCES = [
      "url": "https://www.londonstockexchange.com/news?tab=news-explorer", "pages": 1},
     {"name": "Euronext company news",
      "url": "https://live.euronext.com/en/products/equities/company-news", "pages": 1},
-    {"name": "Nasdaq Nordic company news",
-     "url": "https://www.nasdaqomxnordic.com/news/companynews", "pages": 1},
     {"name": "Cision (nordici ed Europa)",
      "url": "https://news.cision.com/", "pages": 1},
     {"name": "EQS News",
@@ -102,15 +100,21 @@ def main():
                         "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"),
             viewport={"width": 1400, "height": 2200},
         )
-        page = ctx.new_page()
         for src in SOURCES:
             texts = []
             for p in range(1, src["pages"] + 1):
                 url = src["url"].format(p=p)
-                try:
-                    texts.append(f"--- {url} ---\n" + read_page(page, url))
-                except Exception as e:
-                    texts.append(f"--- {url} ---\nERRORE: {e}")
+                text = None
+                for attempt in range(2):  # un secondo tentativo se la pagina non si apre
+                    page = ctx.new_page()  # pagina nuova per ogni sito: un errore non blocca gli altri
+                    try:
+                        text = read_page(page, url)
+                        break
+                    except Exception as e:
+                        text = f"ERRORE: {e}"
+                    finally:
+                        page.close()
+                texts.append(f"--- {url} ---\n" + text)
             body = "\n\n".join(texts)
             ok = "ERRORE" not in body and len(body) > 1500
             status.append(f"{src['name']}: {'OK' if ok else 'PROBLEMA'} ({len(body)} caratteri)")
