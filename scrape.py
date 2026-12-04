@@ -86,9 +86,9 @@ def read_page(page, url):
 def main():
     now = datetime.now(LONDON)
     force = "--force" in sys.argv
-    # Il workflow parte due volte (per coprire ora solare e legale): gira solo alle 07 di Londra.
-    if not force and now.hour != 7:
-        print(f"Ora di Londra {now:%H:%M}: non è la finestra delle 07, esco.")
+    # Il workflow parte più volte (ora solare e legale, ritardi di GitHub): gira tra le 07:00 e le 08:59 di Londra.
+    if not force and now.hour not in (7, 8):
+        print(f"Ora di Londra {now:%H:%M}: fuori dalla finestra 07-08, esco.")
         return
 
     sections, flagged, status = [], [], []
