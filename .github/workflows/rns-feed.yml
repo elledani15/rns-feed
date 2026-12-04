@@ -2,9 +2,13 @@ name: RNS feed
 
 on:
   schedule:
-    # Due orari UTC per coprire ora solare e legale: lo script gira solo quando a Londra sono le 07.
-    - cron: "40 6 * * 1-5"
-    - cron: "40 7 * * 1-5"
+    # Orari UTC. D'inverno girano i due delle 07 (07:05 e 07:20 a Londra); d'estate tutti e quattro
+    # (07:05, 07:20, 08:05, 08:20 a Londra). Lo script esce se a Londra non sono tra le 07:00 e le 08:59.
+    # GitHub spesso parte in ritardo: più partenze e una finestra più ampia evitano di restare senza feed.
+    - cron: "5 6 * * 1-5"
+    - cron: "20 6 * * 1-5"
+    - cron: "5 7 * * 1-5"
+    - cron: "20 7 * * 1-5"
   workflow_dispatch: {}   # pulsante "Run workflow" per le prove manuali
 
 permissions:
