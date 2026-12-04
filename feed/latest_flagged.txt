@@ -1,27 +1,22 @@
-RNS feed del 02/12/2026, letto alle 15:20 (Londra).
+RNS feed del 04/12/2026, letto alle 10:36 (Londra).
 
 STATO FONTI
-Investegate (RNS e altri, UK): OK (41429 caratteri)
-London Stock Exchange News Explorer: OK (3534 caratteri)
-Euronext company news: OK (7891 caratteri)
-Cision (nordici ed Europa): OK (15456 caratteri)
-EQS News: OK (12754 caratteri)
-MFN (nordici): OK (5530 caratteri)
+Investegate (RNS e altri, UK): PROBLEMA (8073 caratteri)
+London Stock Exchange News Explorer: OK (3603 caratteri)
+Euronext company news: OK (9738 caratteri)
+Cision (nordici ed Europa): OK (12622 caratteri)
+EQS News: OK (12456 caratteri)
+MFN (nordici): OK (6317 caratteri)
 
 RIGHE SEGNALATE (parole chiave)
-[Investegate (RNS e altri, UK)] RNS | Jet2 (JET2) | Publication of Prospectus
-[Investegate (RNS e altri, UK)] RNS | SANCTUARY CAPITAL PLC (71WG) | Sanctuary Group 2027 Half Year Trading Update
-[Investegate (RNS e altri, UK)] RNS | CloudCoco Group (CLCO) | Year End Trading Update
-[Investegate (RNS e altri, UK)] RNS | BEXIMCO PHARMACEUTICALS LIMITED (BXP) | Notice of the 50th Annual General Meeting
-[Investegate (RNS e altri, UK)] RNS | Johnson Service Group (JSG) | Trading Update and FY27 Outlook
-[Investegate (RNS e altri, UK)] RNS | Berkeley Group Holdings (The) (BKG) | Trading Statement
-[Investegate (RNS e altri, UK)] RNS | Golden Prospect Precious Metals Ltd. (GPM) | Shareholder Notification 2027 Subscription Rights
-[Investegate (RNS e altri, UK)] RNS | Rockwood Strategic (RKW) | Issue of Equity and TVR
-[Investegate (RNS e altri, UK)] RNS | BEXIMCO PHARMACEUTICALS LIMITED (BXP) | Notice of the 49th Annual General Meeting
-[Euronext company news] 14:00 CET Olav Thon Eiendom AS KAPITALFORHØYELSE I OLAV THON EIENDOM AS 35101010 Real Estate Holding and Development Kapital- og stemmerettsendringer | 02 Dec 2026 | 14:00 CET Olav Thon Eiendom AS SHARE CAPITAL INCREASE IN OLAV THON EIENDOM AS 35101010 Real Estate Holding and Development Total number of voting rights and capital
-[Cision (nordici ed Europa)] Huhtamaki reaches CDP Leadership level in Climate Change with an A- score | WED, DEC 02, 2026 14:25 CET | Huhtamaki received an A- score for Climate Change in CDP’s 2026 assessment, placing the company at CDP’s Leadership level. Huhtamaki also maintained B scores for Forests and Water Security.
+[Investegate (RNS e altri, UK)] RNS | Union Jack Oil (UJO) | Subscription of £0.6m and Retail Offer upto £0.2m
+[Euronext company news] 07:00 CET TGS ASA TGS Awarded Streamer Contract in West Africa 60101030 Oil Equipment and Services Additional regulated information required to be disclosed under the laws of a Member State | 04 Dec 2026 | 07:00 CET 5th Planet Games A/S 60-2026 5th Planet Games A/S - Registration of the National Prospectus and Commencement of the Subscription Period for the Rights Issue on 4 December 2026 40203045 Toys Prospectus / admission document
+[Cision (nordici ed Europa)] CapMan Real Asset Debt, through CAERUS Debt Investments AG (“CAERUS”) acting as investment adviser to its institutional real estate debt funds, has successfully closed a three-year senior financing of €82.50m secured by a diversified portfolio of 51 properties across 17 locations in the Netherlands. | The portfolio comprises residential, light-industrial, retail, and office properties, complemented by smaller | Enorama Pharma: BULLETIN FROM THE EXTRAORDINARY GENERAL MEETING, AND SECOND MEETING FOR LIQUIDATION PURPOSES, IN ENORAMA PHARMA AB (PUBL)
+[Cision (nordici ed Europa)] Enorama Pharma: BULLETIN FROM THE EXTRAORDINARY GENERAL MEETING, AND SECOND MEETING FOR LIQUIDATION PURPOSES, IN ENORAMA PHARMA AB (PUBL) | FRI, DEC 04, 2026 10:30 CET | On 4 December 2026, an extraordinary general meeting, which also served as the second meeting for liquidation purposes, was held in Enorama Pharma AB (publ), reg. no. 556716-5591 (“Enorama Pharma” or the “Company”). Below is a summary of the resolutions that were passed.
+[Cision (nordici ed Europa)] On 4 December 2026, an extraordinary general meeting, which also served as the second meeting for liquidation purposes, was held in Enorama Pharma AB (publ), reg. no. 556716-5591 (“Enorama Pharma” or the “Company”). Below is a summary of the resolutions that were passed. | Resolution on the introduction of interest under a loan agreement | The general meeting resolved, in accordance with the board of directors’ proposal, to introduce interest at an annual rate of nine (9) per cent under the loan agreement entered into by the Company with DS Global Pte. Limited (“DS Global”) on 13 November
 [EQS News] Dec 26 | Verbio SE | Annual general meeting 2026 (virtual event)
-[MFN (nordici)] 15:36:00 | Infant Bacterial Therapeutics | IBT publishes information document regarding rights issue
-[MFN (nordici)] 15:36:00 | Infant Bacterial Therapeutics | IBT offentliggör informationsdokument avseende företrädesemission
-[MFN (nordici)] 15:00:00 | AcadeMedia | Bulletin from the Annual General Meeting of AcadeMedia AB (publ)
+[MFN (nordici)] 11:00:00 | Subgen AI | Bulletin from the extraordinary general meeting in Subgen AI AB on 4 December 2026
+[MFN (nordici)] 10:30:00 | Enorama Pharma | Enorama Pharma: BULLETIN FROM THE EXTRAORDINARY GENERAL MEETING, AND SECOND MEETING FOR LIQUIDATION PURPOSES, IN ENORAMA PHARMA AB (PUBL)
+[MFN (nordici)] 08:55:00 | Gapwaves | Investors undertake to subscribe for units for approximately SEK 4.1 million in Gapwaves’ rights issue following a transfer of unit rights from the largest shareholder
+[MFN (nordici)] 08:55:00 | Gapwaves | Investerare åtar sig att teckna units för cirka 4,1 MSEK i Gapwaves företrädesemission efter överlåtelse av uniträtter från största ägaren
 
